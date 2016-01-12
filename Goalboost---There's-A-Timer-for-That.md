@@ -1,0 +1,1 @@
+Goalboost is a personal time tracker and professional time and billing system being developed under an [employee owned source code](https://github.com/CodeSolid/Goalboost/blob/master/LICENSE.md) license.
